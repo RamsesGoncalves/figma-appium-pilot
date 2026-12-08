@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "artifact_id": "synthetic-android-tree-v1",
+  "provenance": {"type": "synthetic_fixture_not_appium_capture"},
+  "candidates": [
+    {"candidate_id": "username", "resource_id": "login.username", "label": "Username", "control_type": "EditText", "bounds": [20, 100, 340, 150]},
+    {"candidate_id": "password", "resource_id": "login.password", "label": "Password", "control_type": "EditText", "bounds": [20, 160, 340, 210]},
+    {"candidate_id": "submit", "resource_id": "login.submit", "label": "Sign in", "control_type": "Button", "bounds": [20, 220, 340, 275]},
+    {"candidate_id": "error", "resource_id": "login.error", "label": "Invalid credentials", "control_type": "TextView", "bounds": [20, 280, 340, 320]},
+    {"candidate_id": "required", "resource_id": "login.required", "label": "Required field", "control_type": "TextView", "bounds": [20, 280, 340, 320]},
+    {"candidate_id": "home", "resource_id": "home.title", "label": "Home", "control_type": "TextView", "bounds": [20, 20, 340, 70]}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "figma-appium-synthetic-e2e",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {"test:e2e": "node login.e2e.mjs"},
+  "devDependencies": {"webdriverio": "9.15.0"}
+}

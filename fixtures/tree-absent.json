@@ -1,0 +1,1 @@
+{"schema_version":"1.0","artifact_id":"synthetic-android-tree-absent-v1","provenance":{"type":"synthetic_fixture_not_appium_capture"},"candidates":[{"candidate_id":"username","resource_id":"login.username","label":"Username","control_type":"EditText","bounds":[20,100,340,150]}]}

@@ -1,0 +1,15 @@
+plugins {
+    id 'com.android.application' version '8.7.3'
+}
+
+android {
+    namespace 'local.figmaappium'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'local.figmaappium'
+        minSdk 23
+        targetSdk 28
+        versionCode 1
+        versionName '1.0.0'
+    }
+}

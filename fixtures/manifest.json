@@ -1,0 +1,11 @@
+{
+  "manifest_version": "1.0",
+  "notice": "Synthetic fixtures only. Tree files are fixtures, not Appium observations.",
+  "artifacts": [
+    {"path":"fixtures/design.json","role":"design_fixture","provenance":"synthetic; visual simulated"},
+    {"path":"fixtures/tree-baseline.json","role":"tree_fixture","provenance":"synthetic; not Appium capture"},
+    {"path":"fixtures/tree-renamed.json","role":"evaluation_case","provenance":"synthetic; not Appium capture"},
+    {"path":"fixtures/tree-ambiguous.json","role":"evaluation_case","provenance":"synthetic; not Appium capture"},
+    {"path":"fixtures/tree-absent.json","role":"evaluation_case","provenance":"synthetic; not Appium capture"}
+  ]
+}

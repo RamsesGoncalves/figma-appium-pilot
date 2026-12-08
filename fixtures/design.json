@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "artifact_id": "synthetic-login-design-v1",
+  "provenance": {"type": "synthetic_fixture", "visual": "simulated_structure_only"},
+  "elements": [
+    {"id": "login.title", "label": "Welcome", "type": "text"},
+    {"id": "login.username", "label": "Username", "type": "input", "required": true},
+    {"id": "login.password", "label": "Password", "type": "password", "required": true},
+    {"id": "login.submit", "label": "Sign in", "type": "button"},
+    {"id": "login.error", "label": "Invalid credentials", "type": "message"},
+    {"id": "login.required", "label": "Required field", "type": "validation"},
+    {"id": "home.title", "label": "Home", "type": "text"}
+  ]
+}
